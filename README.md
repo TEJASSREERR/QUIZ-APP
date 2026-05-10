@@ -40,8 +40,8 @@ A 5-question quiz app with score tracking.
 ## 🚀 How to Run
 
 ```bash
-# Clone the repo
-git clone https://github.com/yourusername/my-app.git
+
+git clone https://github.com/TEJASSREERR/my-app.git
 
 # Go into the folder
 cd my-app
@@ -60,6 +60,6 @@ npm start
 - Full stack with Node.js
 
 ## 👨‍💻 Author
-- Name: Your Name
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Location: Chennai, India
+- Name: TEJASSREE R R
+- GitHub: [@TEJASSREERR](https://github.com/TEJASSREERR)
+- Location: NAMAKKAL, India
